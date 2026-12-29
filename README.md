@@ -2,9 +2,6 @@
 
 # ⚡ Bahattin Yunus Çetin — Portfolyo & Mühendislik Vitrini
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### **Yapay Zekâ · Otonom Sistemler · Gömülü Yazılım Mühendisi**
 **ODTÜ (BÖTE / CEIT) & Hacettepe Üniversitesi**
 
